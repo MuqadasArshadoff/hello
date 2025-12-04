@@ -1,0 +1,11 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF0FB7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7A1FFF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <path d="M 20 30 L 35 30 L 35 70 Q 35 80 25 80 L 20 80 Q 15 80 15 75 L 15 35 Q 15 30 20 30 M 40 30 L 50 30 L 55 70 Q 55 80 45 80 L 40 80 Q 35 80 35 75 L 35 35 Q 35 30 40 30" 
+        fill="none" stroke="url(#logoGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="50" r="35" fill="none" stroke="url(#logoGradient)" stroke-width="2" opacity="0.3"/>
+</svg>
